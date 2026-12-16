@@ -10,7 +10,7 @@ require (
 	github.com/go-task/slim-sprig/v3 v3.0.0
 	github.com/joho/godotenv v1.5.1
 	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/gomega v1.46.0
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.15.2
 )
