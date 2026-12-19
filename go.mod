@@ -9,8 +9,8 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/go-task/slim-sprig/v3 v3.0.0
 	github.com/joho/godotenv v1.5.1
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/ginkgo/v2 v2.39.0
+	github.com/onsi/gomega v1.47.0
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.16.0
 )
