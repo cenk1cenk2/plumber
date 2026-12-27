@@ -12,7 +12,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.40.4
 	github.com/onsi/gomega v1.47.5
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.16.3
+	github.com/urfave/cli/v3 v3.17.0
 )
 
 require (
