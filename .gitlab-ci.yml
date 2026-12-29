@@ -19,8 +19,13 @@ include:
     file:
       - /semantic-release/publish.gitlab-ci.yml
   - project: devops/pipelines
-    ref: references@1.7.0
+    ref: references@1.8.0
     file: /references/workflow.gitlab-ci.yml
+
+workflow:
+  rules:
+    - !reference [.references.rules.workflow.untagged]
+    - !reference [.references.rules.workflow.default]
 
 install:
   stage: install
