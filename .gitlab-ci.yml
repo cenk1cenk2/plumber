@@ -6,7 +6,7 @@ stages:
 
 include:
   - project: devops/pipelines
-    ref: go@2.2.3
+    ref: go@2.3.0
     file:
       - /go/install.gitlab-ci.yml
       - /go/lint.gitlab-ci.yml
@@ -19,7 +19,7 @@ include:
     file:
       - /semantic-release/publish.gitlab-ci.yml
   - project: devops/pipelines
-    ref: references@1.6.0
+    ref: references@1.7.0
     file: /references/workflow.gitlab-ci.yml
 
 install:
